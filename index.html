@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--font-awesome  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/form.css">
+    <title>test_JS</title>
+</head>
+<body>
+    <form>
+        <a class="logo" href="#">
+        <img src="./image/img_crud.png" alt="img">
+        </a>        
+    
+        <div class="name">
+         <input type="text" id="name" placeholder="User Name">
+         <span class="name_message"></span>
+        </div>
+
+        <div class="wapper_password_mass">
+            <div class="input-wrapper">
+            <input type="password" id="password" placeholder="password">
+            <button type="button" id="togglePassword" class="toggle-btn">
+                <i class="fa-regular fa-eye-slash"></i>
+            </button>
+            </div>
+            <span class="password_message"></span>
+        </div>
+
+        <button id="run">RUN</button>
+        <span class="Welcome_message"></span>
+    </form>
+    <script src="./js/form.js"></script>
+</body>
+</html>
+
